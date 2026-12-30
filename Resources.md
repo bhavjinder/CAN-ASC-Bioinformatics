@@ -10,13 +10,14 @@ nav_order: 2
 
 The transcriptomic dataset used in this workshop was derived from the study: 
 
-{: .highlight}
 > A role for noncoding RNAs and alternative splicing in the regulation of neutrophil activation and gene expression in systemic lupus erythematosus.
 > Grace Filbertine, Alzbeta Chabronova, Xuan Liu, Sam Haldenby, Huw Batten Thomas, Zoe McLaren, Mandy Jayne Peffers, Helen Louise Wright⁠.
 > _Journal of Leukocyte Biology_, Volume 118, Issue 7, July 2026, qiag100
 
 Study paper: [https://doi.org/10.1093/jleuko/qiag100](https://doi.org/10.1093/jleuko/qiag100)
+
 Sequencing data: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422)
+
 Additional sequencing data (small non-coding RNAs): [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318027](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318027)
 
 
