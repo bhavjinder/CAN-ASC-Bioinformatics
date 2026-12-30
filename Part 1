@@ -1,8 +1,9 @@
 ---
-title: Part 1. Setup
-description: Set up and access RStudio through GitHub Codespaces
+title: Part 1. Start RStudio
+description: Access RStudio through GitHub Codespaces
 layout: default
-nav_order: 3
+parent: Workshop
+nav_order: 1
 ---
 
 # Background
