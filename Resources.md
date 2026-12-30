@@ -15,10 +15,20 @@ The transcriptomic dataset used in this workshop was derived from the study:
 Sequencing data were obtained from [Gene Expression Omnibus (GEO)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422)
 
 ### R Markdown 
+
 [Tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html)
+
 [Cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
 
+
+### Tidyverse
+
+Learn more about the [Tidyverse](https://tidyverse.org/) collection of R packages.
+
+Additional books and workshops can be found here: [R for data science](https://tidyverse.org/learn/)
+
 ### DESeq2 Vignette
+
 [DESeq2 vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 
