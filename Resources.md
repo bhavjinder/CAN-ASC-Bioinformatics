@@ -14,11 +14,11 @@ The transcriptomic dataset used in this workshop was derived from the study:
 
 Sequencing data were obtained from [Gene Expression Omnibus (GEO)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422)
 
-### R Markdown 
+### Introduction to R Markdown 
 
-[Tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html)
+For more practice and guidelines on how to use R markdown, check out this [tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html). 
 
-[Cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
+Download the [R markdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf) for commonly used syntax. 
 
 
 ### Tidyverse
@@ -29,7 +29,7 @@ Additional books and workshops can be found here: [R for data science](https://t
 
 ### DESeq2 Vignette
 
-[DESeq2 vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
+The [DESeq2 vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) is a great resource with practical guidelines on importing RNA seq count data and performing differential gene expression analysis. You can also find answers to some of the most common questions. 
 
 
 ### Land acknowledgement
