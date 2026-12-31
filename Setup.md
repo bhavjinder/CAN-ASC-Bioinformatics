@@ -20,3 +20,8 @@ If you don't have access to RStudio, you can launch an instance through GitHub C
 - Download and install RStudio
 - Install additional packages: tidyverse, DESeq2, ggrepel
 - Download data files: 
+
+
+---
+
+**Next:** [Ready to begin!](Workshop.html)
