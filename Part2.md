@@ -112,12 +112,10 @@ Click **Code**, **Insert Chunk**
 
 <img width="560" height="237" alt="image" src="https://github.com/user-attachments/assets/9d2809d8-106f-40ea-a18b-d2a782fbe6e0" />
 
-Update this chunk to include the following: 
+Give this chunk a name (e.g. sessionInfo) and include the following code: 
 
 ```r
-```{r sessionInfo}
 sessionInfo()
-```
 ```
 
 Notice what happens when you **knit** your file now. 
