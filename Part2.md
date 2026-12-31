@@ -87,6 +87,10 @@ Try pressing Knit. It might take a minute to render (your browser might block it
 
 A new html file should open, which is the final rendered version of your .Rmd file! You can **knit** a file at any point when you're writing your .Rmd file (you probably should do this multiple times as you go). You can even click **Knit on Save** to generate the document every time you save. 
 
+This html file will be automatically saved in the same location as your .Rmd file: 
+
+<img width="492" height="244" alt="image" src="https://github.com/user-attachments/assets/f228b911-b0c2-4891-a103-ac84e5b8ceae" />
+
 
 ---
 
