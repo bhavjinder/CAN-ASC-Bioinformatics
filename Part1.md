@@ -9,7 +9,7 @@ nav_order: 1
 # Let's get organized! 
 
 
-![Messy storage room with boxes](https://r4wrds.netlify.app/intro/images/Messy_storage_room_with_boxes.jpg){width=50%}
+![Messy storage room with boxes](https://r4wrds.netlify.app/intro/images/Messy_storage_room_with_boxes.jpg){width=10%}
 
 
 
