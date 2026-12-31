@@ -21,4 +21,4 @@ Learn to import datasets into RStudio and perform basic quality control (QC) che
 
 ---
 
-Next: [Part 4. Optional Differential Gene Expression](Part4.html)
+**Next:** [Part 4. Optional Differential Gene Expression](Part4.html)
