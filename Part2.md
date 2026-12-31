@@ -114,7 +114,11 @@ Click **Code**, **Insert Chunk**
 
 Update this chunk to include the following: 
 
-<img width="212" height="114" alt="image" src="https://github.com/user-attachments/assets/7d3c1cac-3806-412e-8992-4a3a21c0a24c" />
+```r
+```{r sessionInfo}
+sessionInfo()
+```
+```
 
 Notice what happens when you **knit** your file now. 
 
