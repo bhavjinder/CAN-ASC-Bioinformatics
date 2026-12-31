@@ -54,17 +54,17 @@ project-name
 
 ## Use RStudio Projects to organize file paths
 
-I would also highly recommend setting up an RStudio Project at the same time you create your project directories. The reason for this is primarily so that you can use file paths relative to your project directory. If you try to run your code on another computer using relative file paths, it won't break looking for files. 
-
-
-
-Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running). 
-
-
-
-
+I would also highly recommend setting up an RStudio Project at the same time you create your project directories. 
 
 What happens when I create an .Rproj? The working directory is set to project directory. 
+
+The primary reason this is important is so that you can use relative file paths (relative to your working directory). If you are using  absolute file paths in your code, which likely be long and contain a username (e.g. `C:/Bhav/Documents/myfile.txt`), your code won't work on any other computer. Using an Rproj will set the working directory to be inside the project directory, so you can secify file paths based on where you are in the project folder. 
+
+## Practice 
+
+Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running).
+File, New Project, Create Project from Existing Directory. Select your project directory. By default, the .RProj file will have the same name as the directory. 
+
 
 By default, RStudio also saves your workspace environment so that when you re-open a project, it picks up where you left off. However, and I would recommend turning this setting off. 
 
@@ -77,7 +77,4 @@ If there are important objects/variables in your evironment that you'd like to s
 ## File naming
 
 While we're here talking about best practices for project management, we also need to address file naming conventions. I highly recommend reading these slides: [How to name files by Jenny Bryan](https://speakerdeck.com/jennybc/how-to-name-files)
-
-
-
 
