@@ -58,7 +58,7 @@ I would also highly recommend setting up an RStudio Project at the same time you
 
 
 
-Open up RStudio (go back to [Setup](Setup.md) if you don't have RStudio running). 
+Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running). 
 
 
 
