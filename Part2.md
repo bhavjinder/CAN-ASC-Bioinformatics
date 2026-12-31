@@ -164,17 +164,39 @@ Keep in mind that image file names will be the same as the code chunk's name. So
 
 ---
 
-## Expand your RStudio skills (optional) 
+### Document as you go! 
 
-If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
+So far, we haven't done any documentation. Whoops! I want to show you how easy it is to document as you're writing code in your .Rmd files. 
 
-Try these commands on your own later: `saveRDS()` or `readRDS()`. 
+Sometimes you're really in the flow of writing your analysis, keep going! But periodically go back and add comments and information about decisions you make, or what certain parts of the code are doing. The sooner you document, the easier it will be for you and others reading your code. This is something I would periodically throughout the day, at the bare minimum remind yourself to do it before logging off. You'll thank yourself later. 
+
+Spend a few minutes adding some markdown text (in the white spaces), and in your code chunks (grey spaces). 
+
+***Note.** Comments in code chunks need to start with # and will be ignored on execution. 
+
+Here's what my .Rmd file looks like after I've added some documentation: 
+
+<img width="373" height="480" alt="image" src="https://github.com/user-attachments/assets/f4108712-6fd1-4fed-aa84-f610f2615629" />
+
 
 ---
 
 [RMarkdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
 [DESeq2 Vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
+
 ---
 
+You're ready to take it another step further and start some data analysis! 
+
 **Next:** [Part 3. Start your own analysis](Part3.html)
+
+---
+
+## Expand your RStudio skills (optional) 
+
+If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
+
+Try these commands on your own later: `saveRDS()` or `readRDS()`. 
+
+
