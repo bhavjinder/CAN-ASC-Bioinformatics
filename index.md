@@ -10,9 +10,9 @@ nav_order: 1
 
 Welcome! 😊
 
-It's time for some hands-on practice working on a bioinformatics data analysis. Feel free to follow along at your own pace and ask questions as they come up. 
+It's time for some hands-on practice using RStudio. Feel free to follow along at your own pace and ask questions as they come up. 
 
-This workshop is designed to expose users to various bioinformatics topics at a very high-level (since we only have an hour together!). If you're interested in learning more about any of these topics, check out the [Resources section]({Resources.html}) for some suggestions to other tutorials, workshops, books, etc. 
+This workshop is designed to expose users to various topics at a very high-level (since we only have an hour together!). If you're interested in learning more about any of these topics, check out the [Resources section]({Resources.html}) for some suggestions to other tutorials, workshops, books, etc. 
 
 
 ---
