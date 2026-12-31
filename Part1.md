@@ -98,7 +98,7 @@ project-name
 
 You should already see two folders here: `docs` and `inputs`, and a few other files. Have a look around and see if you can navigate inside folders. Inside the `inputs` folder are two files that we will use later in the workshop. 
 
-Try opening the file `samples.csv`. This is a metadata file listing all the samples and their associated genotypes. You can close this when you're done. 
+Try opening the file `samples.csv`. This is a metadata file listing all the samples and their associated genotypes. You can close this when you're done.
 
 <img width="612" height="344" alt="image" src="https://github.com/user-attachments/assets/9b6acb6c-be1f-4f02-b739-e9fdffb9d560" />
 
@@ -106,22 +106,11 @@ To move back up a level, you can click the two .. next to the green up arrow, OR
 
 Since we already have a folder for our input data, let's create an *analysis* directory and a *figures* directory. In the directory explorer, click the button that says **Folder** or **New Folder** and enter a name. Note that the folder will be created where you are currently.
 
-<img width="532" height="200" alt="image" src="https://github.com/user-attachments/assets/c71b5c9e-1ec4-463d-87f1-54d1352ab3f8" />
+<img width="492" height="280" alt="image" src="https://github.com/user-attachments/assets/d0f411f5-143c-4ece-8a1b-d6aed7fb4fc6" />
 
-<img width="515" height="243" alt="image" src="https://github.com/user-attachments/assets/e115d2cc-da39-4f2b-9eea-afb829c57d04" />
+<img width="496" height="310" alt="image" src="https://github.com/user-attachments/assets/c6fa0064-0c15-4b07-a4a7-f3e18768d748" />
 
-Let's also add a README file. **File**, **New File**, **Text File**.
-
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bea70614-ca17-4206-aefb-d80d9b116a6e" />
-
-Add some notes such as "This is my practice data analysis project from CAN-ASC workshop Feb 15, 2027." and save the file.
-
-<img width="535" height="444" alt="image" src="https://github.com/user-attachments/assets/3bd3810e-bc19-4016-a014-067176a016ce" />
-
-Enter the path as follows: 
-
-<img width="340" height="150" alt="image" src="https://github.com/user-attachments/assets/aef77e1b-3747-4911-b18a-5f8767abe8a8" />
-
+There's already a README file here, but if there wasn't, you could add one using **File**, **New File**, **Text File**. Feel free to make some changes to this README file. It's your own copy! You can delete it all and customize it to your liking. ✨
 
 ---
 
