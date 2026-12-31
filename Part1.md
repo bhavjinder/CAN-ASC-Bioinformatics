@@ -96,7 +96,7 @@ project-name
 
 ### Set up your project directory structure
 
-You should already see two folders here: `docs` and `inputs`, and a few other files. Have a look around and see if you can navigate inside folders. Inside the `inputs` folder are two files that we will use later in the workshop. 
+You should already see two folders here: `docs` and `inputs`, and a few other files. Have a look around and see if you can navigate inside folders. Inside the `inputs` folder are two files that we will use later in the workshop. You don't need to use anything in `docs`. 
 
 Try opening the file `samples.csv`. This is a metadata file listing all the samples and their associated genotypes. You can close this when you're done.
 
@@ -104,9 +104,9 @@ Try opening the file `samples.csv`. This is a metadata file listing all the samp
 
 To move back up a level, you can click the two .. next to the green up arrow, OR you can directly click on a folder in the path written above (these are clickable links). 
 
-Since we already have a folder for our input data, let's create an *analysis* directory and a *figures* directory. In the directory explorer, click the button that says **Folder** or **New Folder** and enter a name. Note that the folder will be created where you are currently.
+Since we already have a folder for our input data, let's create an *analysis* directory and a *figures* directory. In the directory explorer, click the button that says **Folder** or **New Folder** and enter a name. Note that the folder will be created where you are currently. 
 
-<img width="492" height="280" alt="image" src="https://github.com/user-attachments/assets/d0f411f5-143c-4ece-8a1b-d6aed7fb4fc6" />
+Your directory should now look like this: 
 
 <img width="496" height="310" alt="image" src="https://github.com/user-attachments/assets/c6fa0064-0c15-4b07-a4a7-f3e18768d748" />
 
