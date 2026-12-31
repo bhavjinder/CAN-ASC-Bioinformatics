@@ -168,7 +168,7 @@ Keep in mind that image file names will be the same as the code chunk's name. So
 
 So far, we haven't done any documentation. Whoops! I want to show you how easy it is to document as you're writing code in your .Rmd files. 
 
-Sometimes you're really in the flow of writing your analysis, keep going! But periodically go back and add comments and information about decisions you make, or what certain parts of the code are doing. The sooner you document, the easier it will be for you and others reading your code. This is something I would periodically throughout the day, at the bare minimum remind yourself to do it before logging off. You'll thank yourself later. 
+Sometimes you're really in the flow of writing your analysis, keep going! But periodically go back and add comments and information about decisions you make, or what certain parts of the code are doing. The sooner you document, the easier it will be for you and others reading your code. This is something I try to do as part of my thought process as I'm writing code. At the very bare minimum, remind yourself to do it before logging off. You'll thank yourself later. 
 
 Spend a few minutes adding some markdown text (in the white spaces), and in your code chunks (grey spaces). 
 
