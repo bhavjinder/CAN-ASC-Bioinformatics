@@ -134,6 +134,10 @@ If you **knit** your file again now, you will see additional packages included i
 
 The tidyverse is a collection of R packages that are useful for "tidying" data, or wrangling with your data to put it into a format that is desirable for understanding patterns and creating useful visualizations. I won't be going into much detail about this, but there are plenty of courses to learn basics of tidyverse and data science in general that can be helpful as part of bioformatics data analysis. See [Resource](Resources.html) for some suggestions. We'll be using some basic functions in the next part of this workshop. 
 
+Also try to load `library(DESeq2)`. 
+
+We will also be using DESeq2 package for working with our RNA-seq count matrix. 
+
 
 ---
 
@@ -163,6 +167,7 @@ Try these commands on your own later: `saveRDS()` or `readRDS()`.
 ---
 
 [RMarkdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
+[DESeq2 Vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 ---
 
