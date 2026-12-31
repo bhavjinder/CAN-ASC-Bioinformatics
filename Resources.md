@@ -19,25 +19,20 @@ The transcriptomic dataset used in this workshop was derived from the study:
 
 Sequencing data were obtained from Gene Expression Omnibus (GEO): [GSE309422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422)
 
+---
 
 ### Project Management 
 
-Interested in learning more about how to manage a deluge of data? 
-
-[Find some motivation here](https://r4wrds.netlify.app/intro/m_project_management), or take a look at Jenny Bryan's [R basics and RStudio projects](https://www.stat.ubc.ca/~jenny/STAT545A/block01_basicsWorkspaceWorkingDirProject.html).
+Interested in learning more about how to manage a deluge of data? [Find some motivation here](https://r4wrds.netlify.app/intro/m_project_management), or take a look at Jenny Bryan's [R basics and RStudio projects](https://www.stat.ubc.ca/~jenny/STAT545A/block01_basicsWorkspaceWorkingDirProject.html).
 
 ### Introduction to R Markdown 
 
-For more practice and guidelines on how to use R markdown, check out this [tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html). 
-
-Download the [R markdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf) for commonly used syntax. 
-
+For more practice and guidelines on how to use R markdown, check out this [tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html). Download the [R markdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf) for commonly used syntax. 
 
 ### Tidyverse
 
-Learn more about the [Tidyverse](https://tidyverse.org/) collection of R packages.
+Learn more about the [Tidyverse](https://tidyverse.org/) collection of R packages. Additional books and workshops can be found here: [R for data science](https://tidyverse.org/learn/). Download the [dplyr data transformation](https://rstudio.github.io/cheatsheets/data-transformation.pdf) or [ggplot visualization](https://rstudio.github.io/cheatsheets/data-visualization.pdf) cheatsheets for helpful tips. Better yet, [see them all](https://rstudio.github.io/cheatsheets/) and discover your new favourite R package. 
 
-Additional books and workshops can be found here: [R for data science](https://tidyverse.org/learn/)
 
 ### DESeq2 Vignette
 
