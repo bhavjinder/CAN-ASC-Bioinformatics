@@ -60,6 +60,8 @@ What happens when I create an .Rproj? The working directory is set to project di
 
 The primary reason this is important is so that you can use relative file paths (relative to your working directory). If you are using  absolute file paths in your code, which likely be long and contain a username (e.g. `C:/Bhav/Documents/myfile.txt`), your code won't work on any other computer. Using an Rproj will set the working directory to be inside the project directory, so you can secify file paths based on where you are in the project folder. 
 
+---
+
 ## Practice 
 
 Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running).
@@ -73,10 +75,11 @@ One of the reasons is that it can slow down RStudio when you're trying to open a
 If there are important objects/variables in your evironment that you'd like to save, a better way is to use RDS objects, which can be written to disk. You can import/export RDS objects (try `saveRDS()` or `readRDS()`) in your environment as needed. RDS objects can improve code readability and traceability, while saving .RData can leave workspaces messy with a lot of outdated or intermediate objects. 
 
 
+---
 
 ## File naming
 
-While we're here talking about best practices for project management, we also need to address file naming conventions. I highly recommend reading these slides: [How to name files by Jenny Bryan](https://speakerdeck.com/jennybc/how-to-name-files)
+While we're here talking about best practices, I highly recommend reading these slides: [How to name files by Jenny Bryan](https://speakerdeck.com/jennybc/how-to-name-files)
 
 
 
