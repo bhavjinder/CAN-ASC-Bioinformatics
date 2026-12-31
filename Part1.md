@@ -35,7 +35,7 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 
 <img width="472" height="394" alt="image" src="https://github.com/user-attachments/assets/4a9a0bb1-a7d6-484e-967e-fc049be3b420" />
 
-**Create Project in New Directory**. Pick a name for your project.
+**Create Project in New Directory**. Pick a name for your project (I've just used project). 
 
 <img width="543" height="388" alt="image" src="https://github.com/user-attachments/assets/c8ffaf5a-c943-4489-92a4-d733970e184e" />
 
@@ -49,7 +49,11 @@ Let's check where our working directory is set using the `getwd()` command in th
 
 <img width="612" height="354" alt="image" src="https://github.com/user-attachments/assets/6529bc4e-ba9a-4827-90ce-59201235b02e" />
 
-If you need to refer to any files when you're running a command, you don't need to include this prefix to your file paths. 
+It has printed out "/home/rstudio/project/". This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
+
+You can open/close projects from the drop down menu at the top right. 
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5f09d95c-7f94-4164-92c3-e1d9f826e7c6" />
 
 
 ---
@@ -95,7 +99,21 @@ project-name
 
 ### Set up your project directory structure
 
-Let's create some directories inside our project. 
+Let's create some directories inside our project. In the directory explorer, click the button that says **Folder**. 
+
+<img width="532" height="200" alt="image" src="https://github.com/user-attachments/assets/c71b5c9e-1ec4-463d-87f1-54d1352ab3f8" />
+
+Let's create folders called *analysis*, *inputs*, and *figures*. 
+
+<img width="515" height="243" alt="image" src="https://github.com/user-attachments/assets/e115d2cc-da39-4f2b-9eea-afb829c57d04" />
+
+Let's also add a README file. **File**, **New File**, **Text File**.
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bea70614-ca17-4206-aefb-d80d9b116a6e" />
+
+Add some notes such as "This is my practice data analysis project from CAN-ASC workshop Feb 15, 2027." and save the file.
+
+<img width="535" height="444" alt="image" src="https://github.com/user-attachments/assets/3bd3810e-bc19-4016-a014-067176a016ce" />
 
 
 ---
