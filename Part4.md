@@ -21,4 +21,4 @@ Perform differential gene expression analysis and visualize a volcano plot.
 
 ---
 
-Next: [References & additional resources for more practice](Resources.html)
+**Next:** [References & additional resources for more practice](Resources.html)
