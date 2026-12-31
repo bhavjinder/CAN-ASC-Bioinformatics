@@ -10,13 +10,17 @@ nav_order: 2
 ---
 
 
-You will need access to RStudio in order to follow along with the activities in this workshop. Either option below works!
+You will need access to RStudio in order to follow along with the activities in this workshop. Either option below works.
 
 
 ## Option: Run a virtual RStudio server through GitHub Codespaces. 
 
 If you don't have access to RStudio, you can launch an instance through GitHub Codespaces (with all required packages pre-installed). 
 
+A Codespace keeps running for a while after you close the tab (using up your free hours). Make sure to stop your Codespace when you're not using it. Stopping a Codespace saves your files and you can reopen it later where you left off.
+
+
+---
 
 ## Option: Install RStudio on your own laptop.
 
