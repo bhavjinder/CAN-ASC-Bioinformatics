@@ -1,6 +1,7 @@
 ---
 title: Setup 
 description: Requirements for running this workshop
+layout: default
 nav_order: 2
 ---
 
