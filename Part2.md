@@ -7,4 +7,19 @@ nav_order: 2
 ---
 
 
-# Intro 
+# Part 2. Introduction to R markdown
+
+Best practices for data reproducibility using R Markdown
+
+---
+
+## 
+
+
+---
+
+##
+
+---
+
+Next: [Part 3. Start your own analysis](Part3.html)
