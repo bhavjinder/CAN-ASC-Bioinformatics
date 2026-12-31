@@ -6,9 +6,9 @@ nav_order: 1
 
 Welcome! 😊
 
-It's time for some hands-on practice to set up your very own bioinformatics data analysis. 
+It's time for some hands-on practice to set up your very own bioinformatics data analysis. Feel free to follow along at your own pace and ask questions as they come up. 
 
-Feel free to follow along at your own pace and ask questions as they come up. 
+This workshop is designed to expose users to various bioinformatics topics at a very high-level (since we only have an hour together!). If you're interested in learning more about any of these topics, check out the [Resources section]({Resources.html}) for some suggestions to other tutorials, workshops, books, etc. 
 
 ---
 
@@ -16,12 +16,12 @@ Feel free to follow along at your own pace and ask questions as they come up.
 
 By the end of this workshop, you will learn:  
 
-- Data management using RStudio to organize your analysis
-- Best practices for data reproducibility using R Markdown
-- How to import/export transcriptomic data and analysis results in RStudio
-- Perform data quality control (QC) tests
-- Create a data visualization using ggplot
+- Data management using RStudio to organize your data and analysis code
+- Best practices for reproducibility using R Markdown
+- How to import transcriptomic data in RStudio and perform data quality control (QC) tests
+- How to use DESeq2 to set up prinicipal component analysis (PCA) and create a visualization using ggplot
+- (Optional) How to start a differential gene expression analysis using DESeq2
 
 ---
 
-This workshop is meant to expose users to various bioinformatics topics at a very high-level (since we only have an hour together!). If you're interested in learning more about any of these topics, check out [Resources]({Resources.md}) for some suggestions to other tutorials, workshops, books, etc. 
+**Next:** [Setup and requirements](Setup.html)
