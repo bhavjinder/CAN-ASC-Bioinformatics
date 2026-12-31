@@ -126,11 +126,14 @@ Notice what happens when you **knit** your file now.
 
 Another important standard practice is to load your libraries at the start, preferably in the `setup` chunk. This will help you with immediate error detection, managing any conflicts between packages (if functions have the same name), and front-load your start up overhead. 
 
-Let's used the command `library(tidyverse)` in our setup chunk: 
+Let's use the command `library(tidyverse)` in our setup chunk: 
 
 <img width="446" height="254" alt="image" src="https://github.com/user-attachments/assets/e68e5e4e-0e9b-46b4-8c44-d5e2800faf5f" />
 
 If you **knit** your file again now, you will see additional packages included in the session information. 
+
+The tidyverse is a collection of R packages that are useful for "tidying" data, or wrangling with your data to put it into a format that is desirable for understanding patterns and creating useful visualizations. I won't be going into much detail about this, but there are plenty of courses to learn basics of tidyverse and data science in general that can be helpful as part of bioformatics data analysis. See [Resource](Resources.html) for some suggestions. We'll be using some basic functions in the next part of this workshop. 
+
 
 ---
 
