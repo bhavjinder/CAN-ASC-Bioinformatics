@@ -178,10 +178,21 @@ Here's what my .Rmd file looks like after I've added some documentation:
 
 <img width="373" height="480" alt="image" src="https://github.com/user-attachments/assets/f4108712-6fd1-4fed-aa84-f610f2615629" />
 
+---
+
+## Expand your RStudio skills (optional) 
+
+If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
+
+Try these commands on your own later: `saveRDS()` or `readRDS()`. 
+
 
 ---
 
+### Resources 
+
 [RMarkdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
+
 [DESeq2 Vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 
@@ -191,12 +202,6 @@ You're ready to take it another step further and start some data analysis!
 
 **Next:** [Part 3. Start your own analysis](Part3.html)
 
----
 
-## Expand your RStudio skills (optional) 
-
-If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
-
-Try these commands on your own later: `saveRDS()` or `readRDS()`. 
 
 
