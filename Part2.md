@@ -45,15 +45,19 @@ As mentioned earlier, you can see the three main parts of the R markdown file
 
 <img width="735" height="472" alt="image" src="https://github.com/user-attachments/assets/fb55662c-4f23-4e22-867f-83c1f93843ff" />
 
+Markdown text can be formatted. You can open up the [RMarkdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf) in another tab/window if you want to play with some common syntax. E.g. headers can be written starting with a **#** (largest is a single #, second is ##, third is ###). 
+
 Each code chunk starts with a standard line inside curly brackets {} that specifies: 
 - coding language (`r`)
-- unique name for chunk (no spaces)
-- any chunk-specific parameters (see [Resources section](Resources.html) for a cheatsheet with more details)
+- unique name for chunk (no spaces),
+- any chunk-specific parameters 
   + `include=FALSE` will run the code silently without displaying any code or output
   + `echo=FALSE` will run the code and display output (but not display code)
   + `eval=FALSE` will not run the code, but it will display the code
 
-If you want to set parameters for every code chunk in your document, you can set options in the first code chunk using `knitr::opts_chunk$set()`. We will come back to this later. 
+It's important that each code chunk has a unique name. You won't be able to **knit** your file if there are any duplicate chunk names. 
+
+If you want to set parameters for every code chunk in your document, rather than typing it out in each chunk, you can set it globally using `knitr::opts_chunk$set()`. We will come back to this later. 
 
 
 ---
@@ -90,7 +94,48 @@ A new html file should open, which is the final rendered version of your .Rmd fi
 
 Let's take a few minutes now to customize our .Rmd file for our data analysis using some more tips and tricks that will help elevate your reproducible research skills even further. 
 
-You can create a new R markdown file if you want to keep this practice file. I want you to delete everything from lines 12 onwards (after the code chunk named `setup`).
+Feel free to create a new R markdown file if you want to keep this practice file. 
+
+Delete everything from lines 12 onwards (keep the code chunk named `setup`).
+
+---
+
+### Session Info
+
+The very first customization I recommend is to include your session information at the bottom of your .Rmd. 
+
+What is session info?
+
+R has a built in function called `sessionInfo()` that prints all the details of your current R session, including the R version, operating system, and all attached packages and their versions. Always do this at the start. This is really helpful, especially if you update packages at some point and you're not sure exactly what you used for your code. The versions dare saved alongside your code and documentation. Winning! 
+
+Click **Code**, **Insert Chunk** 
+
+<img width="560" height="237" alt="image" src="https://github.com/user-attachments/assets/9d2809d8-106f-40ea-a18b-d2a782fbe6e0" />
+
+Update this chunk to include the following: 
+
+<img width="212" height="114" alt="image" src="https://github.com/user-attachments/assets/7d3c1cac-3806-412e-8992-4a3a21c0a24c" />
+
+Notice what happens when you **knit** your file now. 
+
+<img width="612" height="476" alt="image" src="https://github.com/user-attachments/assets/1da7dbc3-eff8-443d-b3ea-45ed876bb912" />
+
+---
+
+### Load libraries at the start
+
+Another important standard practice is to load your libraries at the start, preferably in the `setup` chunk. This will help you with immediate error detection, managing any conflicts between packages (if functions have the same name), and front-load your start up overhead. 
+
+Let's used the command `library(tidyverse)` in our setup chunk: 
+
+<img width="446" height="254" alt="image" src="https://github.com/user-attachments/assets/e68e5e4e-0e9b-46b4-8c44-d5e2800faf5f" />
+
+If you **knit** your file again now, you will see additional packages included in the session information. 
+
+---
+
+### Set global knitr options
+
 
 
 ---
@@ -100,6 +145,10 @@ You can create a new R markdown file if you want to keep this practice file. I w
 If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
 
 Try these commands on your own later: `saveRDS()` or `readRDS()`. 
+
+---
+
+[RMarkdown cheatsheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
 
 ---
 
