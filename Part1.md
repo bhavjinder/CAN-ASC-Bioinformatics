@@ -16,6 +16,10 @@ If this is your first time using RStudio, let's familiarize ourselves with the l
 
 <img width="960" height="540" alt="Rstudio" src="https://github.com/user-attachments/assets/e4296666-8039-414e-8e4e-53214e2b3363" />
 
+1. **Console** - this is where you can type and execute R commands. When you open a file, the top of this panel becomes file editor and console will move down. You can run command directly from the file editor.
+2. **Environment** - this is where you will see any saved objects, variables. There's also an indicator of memory usage. The broom icon can be used to clear objects out of the evironment to free up memory. 
+4. **Directory explorer** - this is where you will see your directories and files. 
+
 
 ## RStudio Projects 
 
@@ -27,17 +31,18 @@ The primary reason this is so important is so that you can use relative file pat
 
 ### Create a new project
 
-Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running).
+Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio running) and click **File**, **New Project**. 
 
-<SLIDES?>File, New Project, Create Project in New Directory. Pick a name for your project.
+<img width="472" height="394" alt="image" src="https://github.com/user-attachments/assets/4a9a0bb1-a7d6-484e-967e-fc049be3b420" />
+
+**Create Project in New Directory**. Pick a name for your project.
+<img width="543" height="388" alt="image" src="https://github.com/user-attachments/assets/c8ffaf5a-c943-4489-92a4-d733970e184e" />
+<img width="532" height="381" alt="image" src="https://github.com/user-attachments/assets/5b2249cf-5ed2-4fb8-aee2-2914ad402af7" />
+<img width="534" height="383" alt="image" src="https://github.com/user-attachments/assets/0025f053-9d85-4c35-8edb-527070caaa37" />
 
 By default, the .RProj file will have the same name as the directory. 
 
-By default, RStudio also saves your workspace environment so that when you re-open a project, it picks up where you left off. However, and I would recommend turning this setting off. 
-
-One of the reasons is that it can slow down RStudio when you're trying to open a project because there may be too many large objects taking up a lot of memory. This happens quicker than you would think with high-throughput datasets and with manuscript-quality figures. 
-
-If there are important objects/variables in your evironment that you'd like to save, a better way is to use RDS objects, which can be written to disk. You can import/export RDS objects in your environment as needed (try these on your own later: `saveRDS()` or `readRDS()`). RDS objects can improve code readability and traceability, while saving .RData can leave workspaces messy with a lot of outdated or intermediate objects. 
+**Optional tip:** If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. You can import/export RDS objects in your environment as needed (try these on your own later: `saveRDS()` or `readRDS()`). RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. 
 
 
 ---
