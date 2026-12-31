@@ -10,7 +10,7 @@ It's time for some hands-on practice to set up your very own bioinformatics data
 
 This workshop is designed to expose users to various bioinformatics topics at a very high-level (since we only have an hour together!). If you're interested in learning more about any of these topics, check out the [Resources section]({Resources.html}) for some suggestions to other tutorials, workshops, books, etc. 
 
----
+
 
 ## Learning Objectives:
 
@@ -22,7 +22,7 @@ By the end of this workshop, you will learn:
 - How to use DESeq2 to set up prinicipal component analysis (PCA) and create a visualization using ggplot
 - (Optional) How to start a differential gene expression analysis using DESeq2
 
----
+
 
 ## Dataset
 
