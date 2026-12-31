@@ -78,3 +78,8 @@ If there are important objects/variables in your evironment that you'd like to s
 
 While we're here talking about best practices for project management, we also need to address file naming conventions. I highly recommend reading these slides: [How to name files by Jenny Bryan](https://speakerdeck.com/jennybc/how-to-name-files)
 
+
+
+---
+
+Next: [Part 2](Part2.html)
