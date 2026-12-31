@@ -36,8 +36,11 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 <img width="472" height="394" alt="image" src="https://github.com/user-attachments/assets/4a9a0bb1-a7d6-484e-967e-fc049be3b420" />
 
 **Create Project in New Directory**. Pick a name for your project.
+
 <img width="543" height="388" alt="image" src="https://github.com/user-attachments/assets/c8ffaf5a-c943-4489-92a4-d733970e184e" />
+
 <img width="532" height="381" alt="image" src="https://github.com/user-attachments/assets/5b2249cf-5ed2-4fb8-aee2-2914ad402af7" />
+
 <img width="534" height="383" alt="image" src="https://github.com/user-attachments/assets/0025f053-9d85-4c35-8edb-527070caaa37" />
 
 By default, the .RProj file will have the same name as the directory. 
