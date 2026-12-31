@@ -152,8 +152,8 @@ Update your `setup` chunk as follows:
 ```r
 knitr::opts_chunk$set(echo = TRUE,
                       fig.path = "../figures/",
-  dev = c("png", "pdf"),
-  dpi = 300)
+                      dev = c("png", "pdf"),
+                      dpi = 300)
 ```
 
 Keep in mind that image file names will be the same as the code chunk's name. So make sure you provide detail in your code chunk names. For example, if I'm putting together a manuscript, I might name my code chunk `Figure_1_PCA_plot`. With that same token, try to organize your code chunks to only output 1 plot per chunk. It's okay if you end up with multiple images per chunk (the names will be appended with numbers). 
