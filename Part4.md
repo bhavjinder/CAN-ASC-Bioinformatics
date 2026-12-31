@@ -1,5 +1,5 @@
 ---
-title: Part 4 (Optional)
+title: Part 4. (Optional)
 description: Differential Gene Expression Analysis
 layout: default
 parent: Workshop
