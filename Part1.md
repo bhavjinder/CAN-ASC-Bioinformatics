@@ -124,12 +124,4 @@ While we're here talking about best practices, I highly recommend reading these 
 
 ---
 
-## Expand your RStudio skills (optional) 
-
-If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
-
-Try these commands on your own later: `saveRDS()` or `readRDS()`. 
-
----
-
 **Next:** [Part 2. Introduction to R markdown](Part2.html)
