@@ -1,5 +1,5 @@
 ---
-title: Part 2 Introduction to R markdown
+title: Part 2. Introduction to R markdown
 description: Introduction to R markdown
 layout: default
 parent: Workshop
