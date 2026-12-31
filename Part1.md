@@ -43,7 +43,7 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 
 <img width="534" height="383" alt="image" src="https://github.com/user-attachments/assets/0025f053-9d85-4c35-8edb-527070caaa37" />
 
-By default, the .RProj file will have the same name as the directory. 
+You will now see an .Rproj file appear in the directory explorer. By default, the .RProj file will have the same name as the directory. 
 
 **Optional tip:** If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. You can import/export RDS objects in your environment as needed (try these on your own later: `saveRDS()` or `readRDS()`). RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. 
 
