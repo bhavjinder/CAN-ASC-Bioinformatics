@@ -35,26 +35,25 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 
 <img width="472" height="394" alt="image" src="https://github.com/user-attachments/assets/4a9a0bb1-a7d6-484e-967e-fc049be3b420" />
 
-**Create Project in New Directory**. Pick a name for your project (I've just used project). 
+**Create Project in Existing Directory**.  
 
-<img width="543" height="388" alt="image" src="https://github.com/user-attachments/assets/c8ffaf5a-c943-4489-92a4-d733970e184e" />
+<img width="532" height="384" alt="image" src="https://github.com/user-attachments/assets/aafc784e-a61b-43b5-bdcc-0721ab5ccbe3" />
 
-<img width="532" height="381" alt="image" src="https://github.com/user-attachments/assets/5b2249cf-5ed2-4fb8-aee2-2914ad402af7" />
-
-<img width="534" height="383" alt="image" src="https://github.com/user-attachments/assets/0025f053-9d85-4c35-8edb-527070caaa37" />
+<img width="530" height="376" alt="image" src="https://github.com/user-attachments/assets/78fb31f6-42de-4777-85e8-77ff54f814f0" />
 
 You will now see an .Rproj file appear in the directory explorer. By default, the .RProj file will have the same name as the directory. 
 
 Let's check where our working directory is set using the `getwd()` command in the console:
 
-<img width="612" height="354" alt="image" src="https://github.com/user-attachments/assets/6529bc4e-ba9a-4827-90ce-59201235b02e" />
+<img width="514" height="448" alt="image" src="https://github.com/user-attachments/assets/bb5db9ad-9d6f-4b38-bf7d-e33c130fe0e4" />
 
-It has printed out `/home/rstudio/project/`. This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
+The output of this command is `/workspaces/CAN-ASC-RNA-Seq`. This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
 
 You can open/close projects from the drop down menu at the top right. 
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5f09d95c-7f94-4164-92c3-e1d9f826e7c6" />
+<img width="361" height="243" alt="image" src="https://github.com/user-attachments/assets/8ce76051-6a9f-467a-a467-a857cddfdad9" />
 
+You can also shut down RStudio with the red power button at the top right. 
 
 ---
 
@@ -99,11 +98,17 @@ project-name
 
 ### Set up your project directory structure
 
-Let's create some directories inside our project. In the directory explorer, click the button that says **Folder**. 
+You should already see two folders here: `docs` and `inputs`, and a few other files. Have a look around and see if you can navigate inside folders. Inside the `inputs` folder are two files that we will use later in the workshop. 
+
+Try opening the file `samples.csv`. This is a metadata file listing all the samples and their associated genotypes. You can close this when you're done. 
+
+<img width="612" height="344" alt="image" src="https://github.com/user-attachments/assets/9b6acb6c-be1f-4f02-b739-e9fdffb9d560" />
+
+To move back up a level, you can click the two .. next to the green up arrow, OR you can directly click on a folder in the path written above (these are clickable links). 
+
+Since we already have a folder for our input data, let's create an *analysis* directory and a *figures* directory. In the directory explorer, click the button that says **Folder** or **New Folder** and enter a name. Note that the folder will be created where you are currently.
 
 <img width="532" height="200" alt="image" src="https://github.com/user-attachments/assets/c71b5c9e-1ec4-463d-87f1-54d1352ab3f8" />
-
-Let's create folders called *analysis*, *inputs*, and *figures*. 
 
 <img width="515" height="243" alt="image" src="https://github.com/user-attachments/assets/e115d2cc-da39-4f2b-9eea-afb829c57d04" />
 
@@ -114,6 +119,11 @@ Let's also add a README file. **File**, **New File**, **Text File**.
 Add some notes such as "This is my practice data analysis project from CAN-ASC workshop Feb 15, 2027." and save the file.
 
 <img width="535" height="444" alt="image" src="https://github.com/user-attachments/assets/3bd3810e-bc19-4016-a014-067176a016ce" />
+
+Enter the path as follows: 
+
+<img width="340" height="150" alt="image" src="https://github.com/user-attachments/assets/aef77e1b-3747-4911-b18a-5f8767abe8a8" />
+
 
 
 ---
