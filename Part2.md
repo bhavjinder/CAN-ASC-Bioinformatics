@@ -13,12 +13,32 @@ Best practices for data reproducibility using R Markdown
 
 ---
 
-## 
+## R markdown
+
+R markdown is a file format (.Rmd) for creating dynamic, reproducible documents in R that combine written plain text, executable "code chunks" and their output. 
+
+It's a great tool to use like a lab notebook to compile your documentation + code + results altogether in one report. 
+
+To create an R markdown file in RStudio, go to **File**, **New File**, **R Markdown**. 
+
+<img width="612" height="530" alt="image" src="https://github.com/user-attachments/assets/74af0efe-0bb1-401b-bcd6-cd1746595001" />
+
+You can specify a title, author and date, as well as output formats. When you render an R markdown file, it will save the output as HTML, PDF, or Word document. This makes it really easy to share your reports with others. Let's keep the default HTML output setting and click **OK**. 
+
+<img width="538" height="480" alt="image" src="https://github.com/user-attachments/assets/81bd888a-9c3c-49c7-aecb-59733c9045a3" />
 
 
 ---
 
 ##
+
+---
+
+## Expand your RStudio skills (optional) 
+
+If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
+
+Try these commands on your own later: `saveRDS()` or `readRDS()`. 
 
 ---
 
