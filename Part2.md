@@ -22,4 +22,4 @@ Best practices for data reproducibility using R Markdown
 
 ---
 
-Next: [Part 3. Start your own analysis](Part3.html)
+**Next:** [Part 3. Start your own analysis](Part3.html)
