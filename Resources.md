@@ -21,6 +21,11 @@ Sequencing data were obtained from Gene Expression Omnibus (GEO): [GSE309422](ht
 
 ---
 
+### GitHub
+
+[GitHub Codespaces Documentation](https://docs.github.com/en/codespaces)
+
+
 ### Project Management 
 
 Interested in learning more about how to manage a deluge of data? [Find some motivation here](https://r4wrds.netlify.app/intro/m_project_management), or take a look at Jenny Bryan's [R basics and RStudio projects](https://www.stat.ubc.ca/~jenny/STAT545A/block01_basicsWorkspaceWorkingDirProject.html).
