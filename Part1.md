@@ -43,17 +43,15 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 
 You will now see an .Rproj file appear in the directory explorer. By default, the .RProj file will have the same name as the directory. 
 
+<img width="496" height="294" alt="image" src="https://github.com/user-attachments/assets/246993cb-f8ea-45d7-86d6-49106aaa784b" />
+
+
 Let's check where our working directory is set using the `getwd()` command in the console:
 
 <img width="514" height="448" alt="image" src="https://github.com/user-attachments/assets/bb5db9ad-9d6f-4b38-bf7d-e33c130fe0e4" />
 
 The output of this command is `/workspaces/CAN-ASC-RNA-Seq`. This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
 
-You can open/close projects from the drop down menu at the top right. 
-
-<img width="361" height="243" alt="image" src="https://github.com/user-attachments/assets/8ce76051-6a9f-467a-a467-a857cddfdad9" />
-
-You can also shut down RStudio with the red power button at the top right. 
 
 ---
 
@@ -125,6 +123,17 @@ Enter the path as follows:
 <img width="340" height="150" alt="image" src="https://github.com/user-attachments/assets/aef77e1b-3747-4911-b18a-5f8767abe8a8" />
 
 
+---
+
+## How to Close a Project
+
+If you need to stop at any point, you can close (and open) projects from the drop down menu at the top right. 
+
+<img width="361" height="243" alt="image" src="https://github.com/user-attachments/assets/8ce76051-6a9f-467a-a467-a857cddfdad9" />
+
+You can also shut down RStudio with the red power button at the top right. 
+
+If you're using a Codespace, you will also need to go back and stop the Codespace. See the [Setup](Setup.html) page for detailed instructions.  
 
 ---
 
