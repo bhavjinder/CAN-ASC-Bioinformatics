@@ -45,10 +45,53 @@ As mentioned earlier, you can see the three main parts of the R markdown file
 
 <img width="735" height="472" alt="image" src="https://github.com/user-attachments/assets/fb55662c-4f23-4e22-867f-83c1f93843ff" />
 
+Each code chunk starts with a standard line inside curly brackets {} that specifies: 
+- coding language (`r`)
+- unique name for chunk (no spaces)
+- any chunk-specific parameters (see [Resources section](Resources.html) for a cheatsheet with more details)
+  + `include=FALSE` will run the code silently without displaying any code or output
+  + `echo=FALSE` will run the code and display output (but not display code)
+  + `eval=FALSE` will not run the code, but it will display the code
+
+If you want to set parameters for every code chunk in your document, you can set options in the first code chunk using `knitr::opts_chunk$set()`. We will come back to this later. 
+
 
 ---
 
-##
+## How to run code in .Rmd file
+
+You might notice that code chunks have green buttons to the top right. The triangle *play* button runs the code inside that chunk (so you don't have to go back and forth with the console).
+
+<img width="612" height="58" alt="image" src="https://github.com/user-attachments/assets/a9bfc86f-7448-4a1e-922a-b92c49e424a1" />
+
+Try running one or more of the code chunks that are shown by default. You'll notice the output is shown right below the code chunk. 
+
+<img width="613" height="184" alt="image" src="https://github.com/user-attachments/assets/38e6cc19-f2d8-49b7-b0d8-45873a658465" />
+
+You might notice a button **Run** at the top of the file. You can also use this menu to help run code in your .Rmd file. 
+
+<img width="837" height="504" alt="image" src="https://github.com/user-attachments/assets/23caba74-49da-4224-8ca7-d9109c842863" />
+
+
+---
+
+## Knit
+
+You may have also noticed a button **Knit**. This calls a backend engine (called knitr) to render the entire .Rmd file into the requested output format (html file in our case). 
+
+Try pressing Knit. It might take a minute to render (your browser might block it from opening a new window, so if you see a Pop-Up blocked error, click **Try Again**).
+
+A new html file should open, which is the final rendered version of your .Rmd file! You can **knit** a file at any point when you're writing your .Rmd file (you probably should do this multiple times as you go). You can even click **Knit on Save** to generate the document every time you save. 
+
+
+---
+
+## Customize our R markdown
+
+Let's take a few minutes now to customize our .Rmd file for our data analysis using some more tips and tricks that will help elevate your reproducible research skills even further. 
+
+You can create a new R markdown file if you want to keep this practice file. I want you to delete everything from lines 12 onwards (after the code chunk named `setup`).
+
 
 ---
 
