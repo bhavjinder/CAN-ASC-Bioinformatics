@@ -49,7 +49,7 @@ Let's check where our working directory is set using the `getwd()` command in th
 
 <img width="612" height="354" alt="image" src="https://github.com/user-attachments/assets/6529bc4e-ba9a-4827-90ce-59201235b02e" />
 
-It has printed out "/home/rstudio/project/". This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
+It has printed out `/home/rstudio/project/`. This is my working directory, so if I need to refer to any files I don't need to include this prefix in my file paths. 
 
 You can open/close projects from the drop down menu at the top right. 
 
