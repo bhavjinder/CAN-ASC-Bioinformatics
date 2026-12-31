@@ -14,14 +14,13 @@ Using RStudio and a consistent directory structure to manage bioinformatics data
 
 ## Create a consistent directory structure 
 
+
 One of the best pieces of advice a bioinformatics post-doc ever gave me was to organize my directory structure before looking at any data files. 
 
 Create a standardized directory structure that works for you. There won't be a one-size-fits-all solution, and you'll quickly learn what works for your particular needs. And it's okay if you need to go back and come up with another solution if it turns out you don't really need to separate files into folders by date (or maybe you do...).  
 
 Make a habit of creating a similar directory structure for every project and this will help you save time trying to find information. 
 
-
----
 
 #### Example project directory structure
 
