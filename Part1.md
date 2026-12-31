@@ -45,7 +45,11 @@ Open up RStudio (go back to [Setup](Setup.html) if you don't have RStudio runnin
 
 You will now see an .Rproj file appear in the directory explorer. By default, the .RProj file will have the same name as the directory. 
 
-**Optional tip:** If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. You can import/export RDS objects in your environment as needed (try these on your own later: `saveRDS()` or `readRDS()`). RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. 
+Let's check where our working directory is set using the `getwd()` command in the console:
+
+<img width="612" height="354" alt="image" src="https://github.com/user-attachments/assets/6529bc4e-ba9a-4827-90ce-59201235b02e" />
+
+If you need to refer to any files when you're running a command, you don't need to include this prefix to your file paths. 
 
 
 ---
@@ -100,7 +104,13 @@ Let's create some directories inside our project.
 
 While we're here talking about best practices, I highly recommend reading these slides: [How to name files by Jenny Bryan](https://speakerdeck.com/jennybc/how-to-name-files)
 
+---
 
+## Expand your RStudio skills (optional) 
+
+If there are important objects/variables in your evironment that you'd like to save and re-use in different parts of your code, use RDS objects, which can be written to disk. RDS objects can improve code readability and traceability, while relying on objects in your environment can leave workspaces messy with a lot of outdated or intermediate objects. You can import/export RDS objects in your environment as needed.
+
+Try these commands on your own later: `saveRDS()` or `readRDS()`. 
 
 ---
 
