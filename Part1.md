@@ -82,4 +82,4 @@ While we're here talking about best practices for project management, we also ne
 
 ---
 
-Next: [Part 2. Introduction to R markdown](Part2.html)
+**Next:** [Part 2. Introduction to R markdown](Part2.html)
