@@ -14,6 +14,13 @@ The transcriptomic dataset used in this workshop was derived from the study:
 
 Sequencing data were obtained from [Gene Expression Omnibus (GEO)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309422)
 
+
+### Project Management 
+
+Interested in learning more about how to manage a deluge of data? 
+
+[Find some motivation here](https://r4wrds.netlify.app/intro/m_project_management), or take a look at Jenny Bryan's [R basics and RStudio projects](https://www.stat.ubc.ca/~jenny/STAT545A/block01_basicsWorkspaceWorkingDirProject.html).
+
 ### Introduction to R Markdown 
 
 For more practice and guidelines on how to use R markdown, check out this [tutorial](https://rstudio.github.io/cheatsheets/html/rmarkdown.html). 
