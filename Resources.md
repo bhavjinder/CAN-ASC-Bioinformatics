@@ -6,6 +6,11 @@ nav_order: 4
 
 # Resources 
 
+Looking for a deeper-dive or some extra practice? I've compiled a few resources for more in-depth information. 
+
+---
+
+
 ### Dataset
 
 The transcriptomic dataset used in this workshop was derived from the study: 
@@ -38,6 +43,7 @@ Additional books and workshops can be found here: [R for data science](https://t
 
 The [DESeq2 vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) is a great resource with practical guidelines on importing RNA seq count data and performing differential gene expression analysis. You can also find answers to some of the most common questions. 
 
+---
 
 ### Land acknowledgement
 
@@ -45,7 +51,7 @@ This workshop and all materials were developed at the BC Children's Hospital Res
 
 Please take a moment to explore [native-land.ca](https://native-land.ca/) and learn about the Indigenous territories, languages, and treaties in your area.
 
-Add links to helpful resources here.
+---
 
 ### Website template
 
