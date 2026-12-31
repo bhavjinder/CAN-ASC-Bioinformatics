@@ -6,10 +6,10 @@ parent: Workshop
 nav_order: 1
 ---
 
-# Let's get organized! 
+# Motivation
 
 
-![Messy storage room with boxes](https://r4wrds.netlify.app/intro/images/Messy_storage_room_with_boxes.jpg){width=10%}
+![Messy storage room with boxes](https://r4wrds.netlify.app/intro/images/Messy_storage_room_with_boxes.jpg)
 
 
 
