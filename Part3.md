@@ -167,6 +167,7 @@ The `design` formula is used to specify the variables that you want to use for m
 Now that our DESeq2 object is set up, let's do a quick check on the size. Use the `dim()` function to check the dimensions (# rows and columns). 
 
 ```r
+# Check dimensions of my deseq object
 dim(dds)
 ```
 
@@ -175,14 +176,63 @@ You should see the dimensions are 500 rows (# genes) and 21 columns (# samples).
 
 ---
 
-## Principal Component Analysis
+## Principal Component Analysis (PCA) and ggplot
+
+Finally, let's make a visualization! 
+
+How can we present this transcriptomic data in a way that we can start to visualize it and learn from the data? 
+
+One first step in visualizing high-throughput data is to reduce the dimensionality and evaluate it in 2-dimensions. A principal component analysis (PCA) can do just that. 
+
+But we can't use our raw counts for PCA. Thave have to be normalized in order to account for differences in sequencing depth between samples, and read lengths. There are many different methods for normalization, and we're going to use the variance stabilizing transformation (vst) to normalize our raw counts. 
+
+Insert a new code chunk (call it `pca`) and try the following code: 
+
+```r
+# Let's use varianceStabilizingTransformation to normalize our counts
+vst.cts <- varianceStabilizingTransformation(dds, blind=TRUE)
+
+# Let's run PCA on the vst-transformed counts 
+# I want to save the data so I can manipulate it and customize the plot
+pcaData <- plotPCA(vst.cts, intgroup=c("genotype"), ntop=500, returnData=TRUE)
+
+# Round the percent variance
+percentVar <- round(100 * attr(pcaData, "percentVar"))
+
+```
+
+I have my data ready for visualization in the variable `pcaData`. 
+
+I'm going to use `ggplot` to visualize these data. `ggplot` is a popular data visualization package to build publication quality images by mapping data variables to visual elements. You can add layers to a plot using `+` to customize it to your liking. 
+
+In this case, I want to plot the first two principal components (PC1, PC2) on the x- and y-axes, with my data colored by genotype so I can compare Healthy Controls and SLE. I want to add points for each sample with a size of 5. 
+
+
+```r
+ggplot(pcaData, aes(x=PC1, y=PC2, color=genotype)) +   # Plot PC1 vs PC2, and color by genotype
+  geom_point(size=5) +                                 # Add points of size 5
+  scale_color_manual(values=c("#6E6A9A", "#729585"))+  # Manually assign two colours
+  xlab(paste0("PC1: ",percentVar[1],"% variance")) +   # Label for the x-axis
+  ylab(paste0("PC2: ",percentVar[2],"% variance")) +   # Label for the y-axis
+  theme_classic(base_size=20)                          # Use the classic theme, with base font size 20
+```
+
+Hopefully you're able to see a visualization of your data that looks similar to this: 
+
+<img width="420" height="300" alt="image" src="https://github.com/user-attachments/assets/179214e3-c6e8-4508-828d-a7c8b8c88f6e" />
 
 ---
 
-## PCA plot using ggplot
+## Putting it altogether
 
+If you **knit** your entire .Rmd file now, you will have the full analysis saved with all output in the .html file, and you should see your PCA plots saved under `figures/`. 
 
+So... what exactly did we find in this example? 
+
+Well, based on PCA, it looks like gene expression of neutrophils collected from SLE patients clusters distinctly away from the healthy controls! The next steps would be to look in detail using DESeq2 to model the gene expression differences that are significantly associated with SLE compared to the controls to start digging into regulatory mechanisms that may be at play. 
 
 ---
 
-**Next:** [Part 4. Optional Differential Gene Expression](Part4.html)
+
+Phew! You made it to the end! Just think about how much fun it'll be to keep going. 😅 
+
