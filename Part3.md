@@ -115,14 +115,48 @@ samples <- read.csv("../inputs/samples.csv") %>%
   # One of the genotypes had a typo so I'm updating to fix it  
   mutate(genotype = case_when(genotype=="HeathyControl" ~ "HealthyControl",
                               .default = genotype))
+                             
 ```
 
 `case_when()` function evaluates sequential `condition ~ value` pairs inside `mutate()` to create or modify columns based on multiple logical rules, returning the value of the first matching condition. In this, if the genotype matches the typo, I'm assigning the correct value. By default, I don't want to change anything. 
+
+I also want to go one step further and `factor` this variable. A `factor` is a way of storing categorical variables that have a fixed set of known groups (in this case, HealthyControl or SLE). This is important for statistical modeling as methods like DESeq2 need to assign a "reference" category. 
+
+
+```r
+# Factor genotype
+samples$genotype <- factor(samples$genotype)
+```
+
+You won't see any changes to the object directly, but you can check the levels that are assigned in the console: 
+
+<img width="612" height="199" alt="image" src="https://github.com/user-attachments/assets/2c5869b1-31a3-4aa3-8380-610670c2164f" />
+
+
+Re-run your code, including QC checks, and you should now only see two genotype groups, **HealthyControl** (10 samples) and **SLE** (11 samples). 
 
 
 ---
 
 ## Building a DESeq2 object
+
+Let's move on to build a DESeq2 object that combines both the count matrix and the sample sheet with genotype information. We've already checked that the order of sample IDs is the same between the two objects. This is very important! 
+
+
+
+Insert a new code chunk and enter the following code: 
+
+```r
+samples$genotype <- factor(samples$genotype)
+
+dds <- DESeqDataSetFromMatrix(countData = cts,
+                              colData = samples,
+                              design = ~ genotype)
+
+```
+
+```
+
 
 ---
 
