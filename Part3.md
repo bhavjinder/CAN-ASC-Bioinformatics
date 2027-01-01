@@ -134,6 +134,15 @@ You won't see any changes to the object directly, but you can check the levels t
 
 Re-run your code, including QC checks, and you should now only see two genotype groups, **HealthyControl** (10 samples) and **SLE** (11 samples). 
 
+One last thing I want to do is check the range of counts in my count matrix. 
+
+```r
+# What are the minimum, maximum, and mean of my count data? 
+min(cts)
+max(cts)
+mean(cts)
+```
+
 You've done some basic QC and you're ready to move on! 
 
 ---
@@ -163,10 +172,6 @@ dim(dds)
 
 You should see the dimensions are 500 rows (# genes) and 21 columns (# samples). 
 
-
----
-
-## Count data QC
 
 ---
 
