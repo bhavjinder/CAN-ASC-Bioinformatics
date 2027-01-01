@@ -69,10 +69,55 @@ Try examining the `cts` object and you'll notice gene names are saved as row nam
 
 It's useful to read in all of your input files at the beginning of your document so it's clear which data you're evaluating and it's easy to update and re-run your code if you need to use newer versions of input files. 
 
+Before moving on, make sure you have both `samples` and `cts` objects in your environment. 
 
 ---
 
-## Quality Control (QC) and unit testing
+## Quality Control (QC) 
+
+Now that we've read in our input files, it's important to perform some quality control (QC) checks on our data. This can be really helpful in catching any errors and ensuring that our data meet our expectations before analysis. 
+
+I'll provide a few basic checks, but you'll likely want to develop your own QC checks based on your specific dataset. 
+
+In this section I'm introducing some new syntax. `%>%` is called a pipe (can also use `|>` in newer versions of R) which essentially passes the left-hand side into the right-hand side function. 
+
+I'm also using some dplyr functions like `group_by()` and `summarise()` to calculate these basic measurements. 
+
+```r
+# How many samples are in my sample sheet? 
+samples %>% 
+  summarise(n())
+
+# How many samples are in my count matrix? 
+ncol(cts)
+
+# Do all the samples in my sample sheet have data in the count matrix? 
+all(samples$sampleID == colnames(cts))
+
+# Are all the samples in my count matrix in my sample sheet? 
+all(colnames(cts) == samples$sampleID)
+
+# How many samples of each genotype are in my dataset? 
+samples %>% group_by(genotype) %>%
+  summarise(n())
+
+```
+
+You should see that there are 21 samples in the sample sheet and the count matrix and all of the IDs match. However, when we check how many samples there are per genotype, there's an extra category called `HeathyControl` (likely a typing error)! 
+
+We'll have to fix this before moving on. We could open the `samples.csv` file and edit this typo. However, that would also leave no record of you changing the input file. We can instead fix this error in our code and document that we found this error. We then maintain a record of such changes. In this case, this isn't a major problem, but hopefully you can appreciate that making changes to input files can be lost, overwritten, and forgotten as you get deep into an analysis. Having a record in your .Rmd and code can easily help you keep track of such changes. 
+
+One way to fix this error is to go back to where you read your input file and update the code: 
+
+```r
+# Read in sample sheet
+samples <- read.csv("../inputs/samples.csv") %>%
+  # One of the genotypes had a typo so I'm updating to fix it  
+  mutate(genotype = case_when(genotype=="HeathyControl" ~ "HealthyControl",
+                              .default = genotype))
+```
+
+`case_when()` function evaluates sequential `condition ~ value` pairs inside `mutate()` to create or modify columns based on multiple logical rules, returning the value of the first matching condition. In this, if the genotype matches the typo, I'm assigning the correct value. By default, I don't want to change anything. 
 
 
 ---
