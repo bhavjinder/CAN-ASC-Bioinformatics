@@ -128,34 +128,40 @@ I also want to go one step further and `factor` this variable. A `factor` is a w
 samples$genotype <- factor(samples$genotype)
 ```
 
-You won't see any changes to the object directly, but you can check the levels that are assigned in the console: 
+You won't see any changes to the object directly, but you can check the levels that are assigned in the console to confirm this worked: 
 
 <img width="612" height="199" alt="image" src="https://github.com/user-attachments/assets/2c5869b1-31a3-4aa3-8380-610670c2164f" />
 
-
 Re-run your code, including QC checks, and you should now only see two genotype groups, **HealthyControl** (10 samples) and **SLE** (11 samples). 
 
+You've done some basic QC and you're ready to move on! 
 
 ---
 
 ## Building a DESeq2 object
 
-Let's move on to build a DESeq2 object that combines both the count matrix and the sample sheet with genotype information. We've already checked that the order of sample IDs is the same between the two objects. This is very important! 
+Building a DESeq2 object entails combining both the RNA-seq count matrix and the sample sheet with information about genotypes. We've already checked that the order of sample IDs is the same between the two objects and we've factored our genotype variable. Since there's only two groups, we don't really care which group is used as the reference.
 
-
-
-Insert a new code chunk and enter the following code: 
+Insert a new code chunk (maybe call it `deseq_object`) and enter the following code: 
 
 ```r
-samples$genotype <- factor(samples$genotype)
-
+# Build a DESeq object with count matrix + sample sheet
 dds <- DESeqDataSetFromMatrix(countData = cts,
                               colData = samples,
                               design = ~ genotype)
-
 ```
 
+You can read in more depth and detail in the [DESeq2 vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#the-deseqdataset). 
+
+The `design` formula is used to specify the variables that you want to use for modeling differential gene expression. The theory behind DESeq2 modeling is not discussed here, but you can find more details again on the [vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#theory-behind-deseq2). If you're not sure about how you should be modeling your dataset, I'd suggest getting some feedback from a statistician! They're great! 😊
+
+Now that our DESeq2 object is set up, let's do a quick check on the size. Use the `dim()` function to check the dimensions (# rows and columns). 
+
+```r
+dim(dds)
 ```
+
+You should see the dimensions are 500 rows (# genes) and 21 columns (# samples). 
 
 
 ---
